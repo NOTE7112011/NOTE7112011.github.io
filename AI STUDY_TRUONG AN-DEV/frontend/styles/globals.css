@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark theme basics: black background + light teal/green accents */
+:root {
+  --bg: #000000;
+  --panel: #071018;
+  --accent: #6ee7b7; /* light teal */
+  --muted: #9ca3af;
+  --text: #e6f3ef;
+}
+
+html, body, #__next {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.button {
+  background: linear-gradient(90deg, #04363f, #062e2f);
+  border: 1px solid rgba(110,231,183,0.12);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
